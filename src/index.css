@@ -1,0 +1,60 @@
+@import "tailwindcss";
+
+:root {
+  color-scheme: light;
+  font-family:
+    Roboto, "Segoe UI", Arial, sans-serif;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  --color-primary: #015AF2;
+  --color-secondary: #04A9FA;
+  --color-primary-dark: #0F419B;
+  --color-accent-red: #D02913;
+  --color-accent-yellow: #E7DC17;
+  --color-text-dark: #221C23;
+  --color-text-light: #E9EAF2;
+  --color-bg: #015AF2;
+  --color-card: #FFFFFF;
+  --bg: #f8fbff;
+  --bg-deep: #e6f1ff;
+  --bg-surface: rgba(255, 255, 255, 0.88);
+  --line: rgba(1, 90, 242, 0.14);
+  --text: #221C23;
+  --muted: rgba(34, 28, 35, 0.72);
+  --accent: #E7DC17;
+  --accent-strong: #D02913;
+  --accent-soft: #04A9FA;
+}
+
+html {
+  margin: 0;
+  min-height: 100%;
+  background:
+    radial-gradient(circle at top, rgba(4, 169, 250, 0.18), transparent 24%),
+    linear-gradient(180deg, #ffffff 0%, #f4f9ff 62%, #edf5ff 100%);
+}
+
+body,
+#root {
+  margin: 0;
+  min-height: 100vh;
+}
+
+body {
+  background:
+    linear-gradient(135deg, rgba(231, 220, 23, 0.06) 25%, transparent 25%) -24px 0 / 48px
+      48px,
+    linear-gradient(225deg, rgba(231, 220, 23, 0.06) 25%, transparent 25%) -24px 0 / 48px
+      48px,
+    linear-gradient(315deg, rgba(208, 41, 19, 0.05) 25%, transparent 25%) 0 0 / 48px 48px,
+    linear-gradient(45deg, rgba(208, 41, 19, 0.05) 25%, transparent 25%) 0 0 / 48px 48px,
+    linear-gradient(180deg, #ffffff 0%, #f4f9ff 62%, #edf5ff 100%);
+  color: var(--text);
+}
+
+button,
+input,
+select {
+  font: inherit;
+}
